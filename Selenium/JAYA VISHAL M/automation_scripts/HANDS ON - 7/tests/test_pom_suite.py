@@ -1,9 +1,9 @@
 import pytest
 
-from simple_form_page import SimpleFormPage
-from checkbox_page import CheckboxPage
-from dropdown_page import DropdownPage
-from input_form_page import InputFormPage
+from pages.simple_form_page import SimpleFormPage
+from pages.checkbox_page import CheckboxPage
+from pages.dropdown_page import DropdownPage
+from pages.input_form_page import InputFormPage
 
 
 @pytest.mark.parametrize(
